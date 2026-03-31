@@ -4,6 +4,7 @@ import Home from '../Screens/Home'
 import About from '../Screens/About'
 import Contact from '../Screens/Contact'
 import Card from '../Screens/Card';
+import ProductDetails from '../Screens/ProductDetails';
 
 const MyapplicationRouter = () => {
   return (
@@ -13,6 +14,7 @@ const MyapplicationRouter = () => {
             <Route path={'/About'} element={<About/>}/>
             <Route path={'/Contact'} element={<Contact/>}/>
             <Route path={'/card'} element={<Card/>}/>
+            <Route path={'/Product/:id'} element={<ProductDetails/>} />
         </Routes>
     </div>
   )
